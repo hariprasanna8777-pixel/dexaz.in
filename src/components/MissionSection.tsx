@@ -48,8 +48,8 @@ const MissionSection = () => {
               whileHover={{ y: -6 }}
               className="bg-white rounded-xl p-8 shadow-sm hover:shadow-md border border-gray-200 transition-all"
             >
-              <div className="w-12 h-12 rounded-lg bg-blue-100 flex items-center justify-center mb-5">
-                <f.icon className="w-6 h-6 text-blue-600" />
+              <div className="w-12 h-12 rounded-lg bg-purple-100 flex items-center justify-center mb-5">
+                <f.icon className="w-6 h-6 text-purple-600" />
               </div>
               <h3 className="font-display font-semibold mb-3 text-lg text-gray-900">{f.title}</h3>
               <p className="text-gray-600 leading-relaxed">{f.desc}</p>
@@ -67,8 +67,8 @@ const MissionSection = () => {
           <h3 className="font-display font-bold text-2xl text-center mb-10">What You'll Achieve</h3>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto">
             {achieveStats.map((s) => (
-              <div key={s.label} className="text-center p-6 rounded-lg bg-blue-50 border border-blue-100">
-                <p className="text-4xl font-bold text-blue-600">{s.value}</p>
+              <div key={s.label} className="text-center p-6 rounded-lg bg-purple-50 border border-purple-100">
+                <p className="text-4xl font-bold text-purple-600">{s.value}</p>
                 <p className="text-sm text-gray-600 mt-2">{s.label}</p>
               </div>
             ))}
@@ -86,7 +86,7 @@ const MissionSection = () => {
             href="https://www.dexaz.in/applications"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-lg bg-blue-600 text-white font-semibold hover:bg-blue-700 transition-colors text-lg"
+            className="inline-flex items-center gap-2 px-8 py-4 rounded-lg bg-purple-600 text-white font-semibold hover:bg-purple-700 transition-colors text-lg"
           >
             Apply for Mission 365 <ArrowRight className="w-5 h-5" />
           </a>
@@ -104,7 +104,7 @@ const MissionSection = () => {
           initial={{ opacity: 0 }}
           animate={inView ? { opacity: 1 } : {}}
           transition={{ delay: 0.6 }}
-          className="text-center italic text-gray-600 max-w-3xl mx-auto border-t-4 border-blue-600 pt-8 text-xl"
+          className="text-center italic text-gray-600 max-w-3xl mx-auto border-t-4 border-purple-600 pt-8 text-xl"
         >
           "365 days of learning, building, and becoming the tech professional you're meant to be — every single day counts."
         </motion.blockquote>

@@ -63,8 +63,8 @@ const ContactSection = () => {
               href="mailto:dexaz.studio.official@gmail.com"
               className="flex items-start gap-5 p-6 rounded-xl bg-gray-50 hover:bg-gray-100 border border-gray-200 transition-all duration-300 group"
             >
-              <div className="w-12 h-12 rounded-lg bg-blue-100 flex items-center justify-center shrink-0 group-hover:bg-blue-600 transition-all duration-300">
-                <Mail className="w-6 h-6 text-blue-600 group-hover:text-white transition-colors" />
+              <div className="w-12 h-12 rounded-lg bg-orange-100 flex items-center justify-center shrink-0 group-hover:bg-orange-600 transition-all duration-300">
+                <Mail className="w-6 h-6 text-orange-600 group-hover:text-white transition-colors" />
               </div>
               <div>
                 <p className="font-semibold text-gray-900 text-lg">Email Us</p>
@@ -76,8 +76,8 @@ const ContactSection = () => {
               href="tel:04212223121"
               className="flex items-start gap-5 p-6 rounded-xl bg-gray-50 hover:bg-gray-100 border border-gray-200 transition-all duration-300 group"
             >
-              <div className="w-12 h-12 rounded-lg bg-blue-100 flex items-center justify-center shrink-0 group-hover:bg-blue-600 transition-all duration-300">
-                <Phone className="w-6 h-6 text-blue-600 group-hover:text-white transition-colors" />
+              <div className="w-12 h-12 rounded-lg bg-orange-100 flex items-center justify-center shrink-0 group-hover:bg-orange-600 transition-all duration-300">
+                <Phone className="w-6 h-6 text-orange-600 group-hover:text-white transition-colors" />
               </div>
               <div>
                 <p className="font-semibold text-gray-900 text-lg">Office</p>
@@ -89,8 +89,8 @@ const ContactSection = () => {
               href="tel:+918489143405"
               className="flex items-start gap-5 p-6 rounded-xl bg-gray-50 hover:bg-gray-100 border border-gray-200 transition-all duration-300 group"
             >
-              <div className="w-12 h-12 rounded-lg bg-blue-100 flex items-center justify-center shrink-0 group-hover:bg-blue-600 transition-all duration-300">
-                <Phone className="w-6 h-6 text-blue-600 group-hover:text-white transition-colors" />
+              <div className="w-12 h-12 rounded-lg bg-orange-100 flex items-center justify-center shrink-0 group-hover:bg-orange-600 transition-all duration-300">
+                <Phone className="w-6 h-6 text-orange-600 group-hover:text-white transition-colors" />
               </div>
               <div>
                 <p className="font-semibold text-gray-900 text-lg">Personal</p>
@@ -99,8 +99,8 @@ const ContactSection = () => {
             </a>
 
             <div className="flex items-start gap-5 p-6 rounded-xl bg-gray-50 border border-gray-200">
-              <div className="w-12 h-12 rounded-lg bg-blue-100 flex items-center justify-center shrink-0">
-                <MapPin className="w-6 h-6 text-blue-600" />
+              <div className="w-12 h-12 rounded-lg bg-orange-100 flex items-center justify-center shrink-0">
+                <MapPin className="w-6 h-6 text-orange-600" />
               </div>
               <div>
                 <p className="font-semibold text-gray-900 text-lg">Location</p>
@@ -125,7 +125,7 @@ const ContactSection = () => {
                 required
                 value={form.name}
                 onChange={(e) => setForm({ ...form, name: e.target.value })}
-                className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent disabled:opacity-50 transition-all duration-300"
+                className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent disabled:opacity-50 transition-all duration-300"
                 placeholder="John Doe"
                 disabled={loading}
               />
@@ -137,7 +137,7 @@ const ContactSection = () => {
                 required
                 value={form.email}
                 onChange={(e) => setForm({ ...form, email: e.target.value })}
-                className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent disabled:opacity-50 transition-all duration-300"
+                className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent disabled:opacity-50 transition-all duration-300"
                 placeholder="john@example.com"
                 disabled={loading}
               />
@@ -148,7 +148,7 @@ const ContactSection = () => {
                 type="tel"
                 value={form.phone}
                 onChange={(e) => setForm({ ...form, phone: e.target.value })}
-                className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent disabled:opacity-50 transition-all duration-300"
+                className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent disabled:opacity-50 transition-all duration-300"
                 placeholder="+91 XXXXX XXXXX"
                 disabled={loading}
               />
@@ -160,7 +160,7 @@ const ContactSection = () => {
                 required
                 value={form.subject}
                 onChange={(e) => setForm({ ...form, subject: e.target.value })}
-                className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent disabled:opacity-50 transition-all duration-300"
+                className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent disabled:opacity-50 transition-all duration-300"
                 placeholder="What is this about?"
                 disabled={loading}
               />
@@ -172,7 +172,7 @@ const ContactSection = () => {
                 rows={4}
                 value={form.message}
                 onChange={(e) => setForm({ ...form, message: e.target.value })}
-                className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-none disabled:opacity-50 transition-all duration-300"
+                className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent resize-none disabled:opacity-50 transition-all duration-300"
                 placeholder="Tell us about your project..."
                 disabled={loading}
               />
@@ -180,7 +180,7 @@ const ContactSection = () => {
             <button
               type="submit"
               disabled={loading}
-              className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-lg bg-blue-600 text-white font-semibold hover:bg-blue-700 transition-all duration-300 hover:shadow-lg disabled:opacity-50 disabled:cursor-not-allowed text-lg"
+              className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-lg bg-orange-600 text-white font-semibold hover:bg-orange-700 transition-all duration-300 hover:shadow-lg disabled:opacity-50 disabled:cursor-not-allowed text-lg"
             >
               <Send className="w-5 h-5" /> {loading ? "Sending..." : "Send Message"}
             </button>

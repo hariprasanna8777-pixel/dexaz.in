@@ -46,8 +46,8 @@ const ServicesSection = () => {
               whileHover={{ y: -12 }}
               className="bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-all duration-300 cursor-pointer group border border-gray-100"
             >
-              <div className="w-12 h-12 rounded-lg bg-blue-100 flex items-center justify-center mb-5 group-hover:bg-blue-600 transition-all duration-300">
-                <s.icon className="w-6 h-6 text-blue-600 group-hover:text-white transition-colors" />
+              <div className="w-12 h-12 rounded-lg bg-green-100 flex items-center justify-center mb-5 group-hover:bg-green-600 transition-all duration-300">
+                <s.icon className="w-6 h-6 text-green-600 group-hover:text-white transition-colors" />
               </div>
               <h3 className="font-display font-semibold mb-3 text-lg text-gray-900">{s.title}</h3>
               <p className="text-sm text-gray-600 leading-relaxed">{s.desc}</p>
